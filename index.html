@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QRコード生成アプリ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>QRコード生成</h1>
+    <p class="subtitle">テキストやURLを入力してQRコードを生成できます</p>
+
+    <div class="input-group">
+      <label for="qr-input">テキスト / URL</label>
+      <input
+        type="text"
+        id="qr-input"
+        placeholder="https://example.com"
+        autocomplete="off"
+      >
+    </div>
+
+    <div class="options">
+      <div class="option-group">
+        <label for="qr-size">サイズ</label>
+        <select id="qr-size">
+          <option value="128">小 (128px)</option>
+          <option value="256" selected>中 (256px)</option>
+          <option value="512">大 (512px)</option>
+        </select>
+      </div>
+      <div class="option-group">
+        <label for="qr-color">色</label>
+        <input type="color" id="qr-color" value="#000000">
+      </div>
+      <div class="option-group">
+        <label for="qr-bg">背景色</label>
+        <input type="color" id="qr-bg" value="#ffffff">
+      </div>
+    </div>
+
+    <button id="generate-btn" type="button">生成</button>
+
+    <div id="qr-result" class="qr-result hidden">
+      <div id="qr-canvas"></div>
+      <button id="download-btn" type="button">画像をダウンロード</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
