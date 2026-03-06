@@ -22,8 +22,8 @@
 GitHub Pagesで公開できます。
 
 1. リポジトリの **Settings** → **Pages** を開く
-2. Source を対象ブランチの `/ (root)` に設定
-3. 保存すると `https://<ユーザー名>.github.io/QR_generator/` で公開されます
+2. **Source** を **GitHub Actions** に設定
+3. `main` ブランチへのプッシュで自動デプロイされ、`https://<ユーザー名>.github.io/QR_generator/` で公開されます
 
 ## 技術スタック
 
